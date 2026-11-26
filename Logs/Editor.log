@@ -1,0 +1,1061 @@
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 15020)
+VBCSCompiler prewarm took 9.56 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.2f1 (770e33f6875c) revision 7802419'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin" at "2026-11-25T18:20:13.8783774Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'ru' Physical Memory: 16321 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-25T18:20:13Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 10796, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              cc085ef971f24287a498d3b4f403f529
+  Correlation Id:          f549bcfb6451d545cfa60c91d758337b
+  External correlation Id: 5610685470705114220
+  Machine Id:              4Tt8LAkrcrGWmtvDNR+s2wa4VXA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Admin" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin-notifications" at "2026-11-25T18:20:13.9246431Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token ni_xi15nlj...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-7JRT-73S5-6MN9-2GWG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10171626374051-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-7JRT-73S5-6MN9-2GWG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10171626374051-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Unity.exe
+-projectpath
+D:\Unity\Prog
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-Admin
+-hubSessionId
+a3396f4a-1ad8-43ef-9091-b2e343517cd3
+-accessToken
+ni_xi15nljEyWd4NhRoMQ2a8LH1uovsoI4Dckbcsy-w009f
+Successfully changed project path to: D:\Unity\Prog
+D:/Unity/Prog
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [19440]  Target information:
+
+Player connection [19440]  * "[IP] 192.168.0.232 [Port] 55504 [Flags] 2 [Guid] 3523726330 [EditorId] 3523726330 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-VA9BLVO) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19440]  * "[IP] 26.15.116.81 [Port] 55504 [Flags] 2 [Guid] 3523726330 [EditorId] 3523726330 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-VA9BLVO) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19440] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19440] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-10260" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-7JRT-73S5-6MN9-2GWG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10171626374051-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 85620e5ff0f47409ed15ac36c7184d6a
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/Unity/Prog[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Active build profile path: `Assets/Settings/Build Profiles/Windows.asset`
+Unity Data Store running and initialised
+Got setting from build profile YAML, name `m_BuildTarget`, value `19`
+Got setting from build profile YAML, name `m_Subtarget`, value `2`
+Initialize engine version: 6000.6.2f1 (770e33f6875c)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Unity/Prog/Assets
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1660 (ID=0x2184)
+    Vendor:   NVIDIA
+    VRAM:     5966 MB
+    Driver:   32.0.16.1656
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56260
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001238 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.811 seconds
+Domain Reload Profiling: 1480ms
+	BeginReloadAssembly (173ms)
+		CreateAndSetChildDomain (11ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (69ms)
+	LoadAllAssembliesAndSetupDomain (396ms)
+		LoadAssemblies (149ms)
+		TypeCache.Refresh (272ms)
+			TypeCache.ScanAssembly (255ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (813ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (133ms)
+			ProcessInitializeOnLoadAttributes (164ms)
+			ProcessInitializeOnLoadMethodAttributes (254ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-7JRT-73S5-6MN9-2GWG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10171626374051-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 59 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.14 (location: D:\Unity\Prog\Library\PackageCache\com.unity.ai.navigation@134dd6a3b97b)
+    com.unity.collab-proxy@2.13.6 (location: D:\Unity\Prog\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.38 (location: D:\Unity\Prog\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\Unity\Prog\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.visualscripting@1.9.12 (location: D:\Unity\Prog\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.searcher@4.9.5 (location: D:\Unity\Prog\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\Unity\Prog\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\Unity\Prog\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.render-pipelines.universal@1e1cf3dcbd40)
+    com.unity.test-framework@1.8.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.test-framework@7a3849e09bd0)
+    com.unity.timeline@6.6.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.timeline@c56d56b0070b)
+    com.unity.ugui@2.6.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.ugui@0f30cee369f3)
+    com.unity.modules.accessibility@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.render-pipelines.core@a14850be21a6)
+    com.unity.shadergraph@17.6.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.shadergraph@96a7923f6bed)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.test-framework.performance@6.6.0 (location: D:\Unity\Prog\Library\PackageCache\com.unity.test-framework.performance@0a60b857a52e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Unity/Prog
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s643ms
+[755/969    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.62 seconds), 1 items updated, 969 evaluated
+AssetDatabase: script compilation time: 1.158860s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.140 seconds
+Domain Reload Profiling: 2328ms
+	BeginReloadAssembly (395ms)
+		DisableScriptedObjects (25ms)
+		CreateAndSetChildDomain (173ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (703ms)
+		LoadAssemblies (348ms)
+		TypeCache.Refresh (218ms)
+			TypeCache.ScanAssembly (204ms)
+		AnalyzeDomain (89ms)
+			BuildScriptInfoCaches (76ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1141ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (139ms)
+			ProcessInitializeOnLoadAttributes (381ms)
+			ProcessInitializeOnLoadMethodAttributes (113ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Starting new worker id: 0 with log in D:/Unity/Prog/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=25b8e820012b06d4ba4ffab0d38e7bcc): Total: 4.314 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1798 ms
+		Asset DB Callback time: managed=44 ms, native=11 ms
+		Scripting: domain reloads=1, domain reload time=1234 ms, compile time=1161 ms, other=64 ms
+		Project Asset Count: scripts=1396, non-scripts=2469
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 215.085ms
+	ApplyChangesToAssetFolders: 0.576ms
+	Scan: 86.515ms
+	Collect global state as custom dependencies: 22.834ms
+	CategorizeScriptCompilationAssets: 55.217ms
+	ProcessAssetsWithTransientArtifactChanges: 90.874ms
+	CategorizeAssets: 63.154ms
+	CompileScripts: 1161.147ms
+	ImportOutOfDateAssets: 1152.433ms (1147.218ms without children)
+		UnloadImportedAssets: 0.956ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.737ms
+		ImportSchedulerStart: 3.481ms
+	PostProcessAllAssets: 44.353ms
+		MonoPostProcessAllAssets: 44.280ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 19.898ms
+			SyncVS.PostprocessSyncProject 4.277ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.244ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.193ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.026ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.861ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.674ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.372ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.354ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.247ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.220ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.210ms
+	UnloadStreamsBegin: 2.264ms
+	PersistCurrentRevisions: 0.143ms
+	GenerateScriptTypeHashes: 2.497ms
+	GenerateScriptTypeSerializationHashes: 4.730ms
+	Untracked: 1417.020ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 4.803ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Prog
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: V (86) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: i (105) to any virtual key
+GetVirtualKey: Could not map char: l (108) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: k (107) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: P (80) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: g (103) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: u (117) to any virtual key
+Unloading 65 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            33.724 ms
+	Integration:            71.602 ms
+	Integration of assets:  3.600 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   108.942 ms
+Unloading 6669 unused Assets / (6.7 MB). Loaded Objects now: 7676.
+Memory consumption went from 424.2 MB to 417.5 MB.
+Total: 16.140100 ms (FindLiveObjects: 1.037900 ms CreateObjectMapping: 0.883600 ms MarkObjects: 7.480300 ms  DeleteObjects: 6.389500 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout D:\Unity\Prog\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/Admin/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+Unity is not designed to run with Administrator privileges.
+
+With elevated access, scripts in your project can modify system files, registry settings, or protected areas, even accidentally.
+This could make your system unstable or unbootable.
+
+Restart as a standard user for the safest experience.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+[Project] Loading completed in 10.668 seconds
+	Project init time: 				7.695 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.302 seconds
+		Asset Database init time: 		0.610 seconds
+		Global illumination init time: 	0.002 seconds
+		Assemblies load time: 			1.523 seconds
+		Unity extensions init time: 	0.041 seconds
+		Asset Database refresh time: 	4.315 seconds
+	Scene opening time: 			1.330 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795630823037,"processId":10260,"projectLoad":10.6684021,"projectInit":7.6950877,"templateInit":0.0,"packageManagerInit":0.3021089,"assetDatabaseInit":0.6103656,"globalIlluminationInit":0.002174,"assembliesLoad":1.523001,"unityExtensionsInit":0.0412021,"assetDatabaseRefresh":4.3145142,"sceneOpening":1.329853}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795630823037,"processId":10260,"editorVersion":"6000.6.2f1 (770e33f6875c)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Worker ready: AssetImportWorkerHW0 0
+GPU Resident Drawer created.
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Created GICache directory at C:/Users/Admin/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.008s, timestamps: [12.086 - 12.094]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "ni_xi15n"... (expires: 2026-11-25T19:09:40Z)
+[Worker0] Imported GUID: c280b27682d552043b4768d0af96a775 - Path: Assets/KT7/Task4/EnemyUnit1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '81896ae283aa6a2eeb1af52818845f0d') in 0.1992717 seconds
+[Worker0] Imported GUID: 09d29433f36030b4192e026e0af87f74 - Path: Assets/KT7/Task4/Enemy.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '039b5c345f6afd9f4097b46f60fdba5e') in 0.0146761 seconds
+[Worker0] Imported GUID: 353528e45aedfda4f8083a7c35a2f008 - Path: Assets/KT7/Task3 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '29999d040b7d7b7722f5c414d6b51e6e') in 0.013428 seconds
+[Worker0] Imported GUID: 459d6f4e44f02ac4a8f3d42b79c9fc5d - Path: Assets/KT7/Task1 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd9d48c7059156ed20a3dbcb723cbe7f5') in 0.0133009 seconds
+[Worker0] Imported GUID: b295befd15de52f4cb591a5ff0ffdbab - Path: Assets/KT7 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '515778afa518e76df3acde741524e6d5') in 0.0132487 seconds
+[Worker0] Imported GUID: 2e8a85a0df10bd0449d6892fbda4ec58 - Path: Assets/KT8/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd1cf648d0329bc5d87b8069e9f2d0659') in 0.0130105 seconds
+[Worker0] Imported GUID: 19e478958f54ac748a3cc2178cff01e6 - Path: Assets/KT8/Materials/Door1.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '86f52270e25114f62dbe035ef0be169f') in 0.0343752 seconds
+[Worker0] Imported GUID: 16b6fd991db43f84a9836211236f3735 - Path: Assets/KT7/Task2/BubbleSort.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0d877c72d62354ef517d371e77ff60bb') in 0.0142524 seconds
+[Worker0] Imported GUID: 6d2556b7c40c3134d8cd222743584270 - Path: Assets/KT8/PlayerController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a7a10d876de6a6f5d3370afa5136851c') in 0.0130295 seconds
+[Worker0] Imported GUID: 55763038e32d18a4a86ae687d7cb99d4 - Path: Assets/KT7/Task2 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd0f711f8bc84a713d0f348dccab0dccd') in 0.0130678 seconds
+[Worker0] Imported GUID: 6c1ebf445d793004e9dd0b74b0eec3e2 - Path: Assets/KT8/PlayerInteraction.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4cfeb8782800cc4d944dae5c246cc47d') in 0.0133848 seconds
+[Worker0] Imported GUID: 703a71bd5d2c3a748832fb26d0b5203c - Path: Assets/KT8/Materials/Door3.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '001a787b80ced43fcab5748384ddb802') in 0.0142939 seconds
+[Worker0] Imported GUID: 50d5cbb6a657a6c48a1a5571b33b861a - Path: Assets/KT8 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5ca250b0da314717c371f781e36794ef') in 0.0135942 seconds
+[Worker0] Imported GUID: f326f253ea8723944a26399308da585a - Path: Assets/KT8/Materials/Door2.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8b3bd5d1e0b6436c6bff326450233d5d') in 0.0155975 seconds
+[Worker0] Imported GUID: 4bdfc08df4cb39c4e81e1d5b53e1d0ea - Path: Assets/KT7/Task3/Ball.physicMaterial - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '727f34030b97e7111db579eb8ceb1fad') in 0.0136841 seconds
+[Worker0] Imported GUID: 02f798fcb8b36454089d720664a39cba - Path: Assets/KT7/Task1/SceneFadeIn.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '267d81a695a7c47dcbced6b8a5f1f956') in 0.0130418 seconds
+[Worker0] Imported GUID: ce3f59eb44f150844be964426b09404a - Path: Assets/KT8/InteractableObject.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cea63b79cfb3a4630143b66ff227fd38') in 0.0130269 seconds
+[Worker0] Imported GUID: b28e44aad805ebe4788265f32efac04b - Path: Assets/KT8/DoorInteractable.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e4f1ebc9270637b753e3c8e186ac45b5') in 0.0132599 seconds
+[Worker0] Imported GUID: 2bfd1febc3f068d43804c7573cb1873b - Path: Assets/KT8/NoteInteractable.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '997836b76724b39859032df8dcdd9e33') in 0.0133725 seconds
+[Worker0] Imported GUID: ac242e6016f3a5a46a3647882ada46ae - Path: Assets/KT7/Task4/EnemyChanger.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3f0a9995fd738eb6c1cf85740e96bac9') in 0.0139423 seconds
+[Worker0] Imported GUID: 3456e763bd89c404c9ad02426e179094 - Path: Assets/KT7/Task4/EnemyUnit3.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c7e783d777f1c9f21530edcbee5dd3e7') in 0.0306636 seconds
+[Worker0] Imported GUID: 99032f6f27da5ec49bcc20e16c63dcd1 - Path: Assets/KT8/Materials/Note.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1faec6f60c135404baf9bce55455a12e') in 0.0152888 seconds
+[Worker0] Imported GUID: d02286093043f004892aa0519c7c1132 - Path: Assets/KT8/KeyInteractable.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '97cb0b81b3a385cf883f933620529b0b') in 0.0140967 seconds
+[Worker0] Imported GUID: d9dd8d85095ee744ab3a2c0819940afe - Path: Assets/KT7/Task1/SceneTransition.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a03ba1db015bc484a5f61ea49257a198') in 0.0132719 seconds
+[Worker0] Imported GUID: 682956ef3118bff409a2676103abbad5 - Path: Assets/KT7/Task4 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '427a41cd66b29a90843dbbfae3120798') in 0.013104 seconds
+[Worker0] Imported GUID: 5eb06768949a36b4ea16d0e1970625c5 - Path: Assets/KT7/Task3/Ball.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7d62e8ff0dde461e2fe7f5dacc373fc0') in 0.0131314 seconds
+[Worker0] Imported GUID: b098f7fda33796c479911fbaf765398a - Path: Assets/KT7/Task4/EnemyUnit2.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd62c9d058265b7fba8da8a01c65c16a0') in 0.0301506 seconds
+UPID Received '2700a6fc-2473-48fb-9149-1130e25baf9d'.
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=f42906ec00f1a1349b71171809b15dd1): Total: 0.070 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=e71002ca83cd1ac4eb111df19edf3cc7): Total: 0.002 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=28d9ab014943afc4db8db544c26c3308): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 15 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            1.224 ms
+	Integration:            18.392 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   19.625 ms
+Unloading 81 unused Assets / (27.1 MB). Loaded Objects now: 8841.
+Memory consumption went from 0.58 GB to 0.56 GB.
+Total: 20.600400 ms (FindLiveObjects: 0.745500 ms CreateObjectMapping: 0.336800 ms MarkObjects: 14.960300 ms  DeleteObjects: 4.241400 ms)
+
+Asset Pipeline Refresh (id=bd88d540f7bd2ba46902bb1740455424): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            1.174 ms
+	Integration:            16.803 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.039 ms
+	Total Operation Time:   18.017 ms
+Unloading 8 unused Assets / (5.2 MB). Loaded Objects now: 8840.
+Memory consumption went from 0.56 GB to 0.56 GB.
+Total: 16.266900 ms (FindLiveObjects: 0.754100 ms CreateObjectMapping: 0.276700 ms MarkObjects: 14.867200 ms  DeleteObjects: 0.063600 ms)
+
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.911100 ms
+Loaded scene 'Assets/Scenes/GameScene.unity'
+	Deserialize:            1.115 ms
+	Integration:            26.214 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       7.979 ms
+	Total Operation Time:   35.311 ms
+Unloading 26 unused Assets / (108.2 KB). Loaded Objects now: 8884.
+Memory consumption went from 0.57 GB to 0.57 GB.
+Total: 30.002900 ms (FindLiveObjects: 0.764200 ms CreateObjectMapping: 0.289400 ms MarkObjects: 28.364400 ms  DeleteObjects: 0.277600 ms)
+
+GPU Resident Drawer disposed.
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            3.425 ms
+	Integration:            18.109 ms
+	Integration of assets:  0.199 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   21.745 ms
+Unloading 0 unused Assets / (39.5 KB). Loaded Objects now: 8758.
+Memory consumption went from 0.57 GB to 0.57 GB.
+Total: 28.352300 ms (FindLiveObjects: 0.880400 ms CreateObjectMapping: 0.372500 ms MarkObjects: 26.764300 ms  DeleteObjects: 0.022200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-7JRT-73S5-6MN9-2GWG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10171626374051-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+GPU Resident Drawer created.
+Opening scene 'Assets/Scenes/GameScene.unity'
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/GameScene.unity'
+	Deserialize:            0.908 ms
+	Integration:            18.560 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.038 ms
+	Total Operation Time:   19.508 ms
+Unloading 6 unused Assets / (197.5 KB). Loaded Objects now: 8835.
+Memory consumption went from 0.57 GB to 0.57 GB.
+Total: 29.048600 ms (FindLiveObjects: 0.860500 ms CreateObjectMapping: 0.335400 ms MarkObjects: 27.480900 ms  DeleteObjects: 0.063100 ms)
+
+Opening scene 'Assets/Scenes/BubbleSort.unity'
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/BubbleSort.unity'
+	Deserialize:            2.028 ms
+	Integration:            18.872 ms
+	Integration of assets:  0.148 ms
+	Thread Wait Time:       0.035 ms
+	Total Operation Time:   21.083 ms
+Unloading 2 unused Assets / (147.5 KB). Loaded Objects now: 8871.
+Memory consumption went from 0.57 GB to 0.57 GB.
+Total: 28.743200 ms (FindLiveObjects: 0.825700 ms CreateObjectMapping: 0.362500 ms MarkObjects: 27.192600 ms  DeleteObjects: 0.053600 ms)
+
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.815 ms
+	Integration:            21.033 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   21.858 ms
+Unloading 4 unused Assets / (143.9 KB). Loaded Objects now: 8785.
+Memory consumption went from 0.57 GB to 0.57 GB.
+Total: 27.891300 ms (FindLiveObjects: 0.730700 ms CreateObjectMapping: 0.245200 ms MarkObjects: 26.554500 ms  DeleteObjects: 0.054700 ms)
+
+GPU Resident Drawer created.
+Asset Pipeline Refresh (id=563986d942260ce4bb9c259a2a90f137): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            1.297 ms
+	Integration:            21.407 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.034 ms
+	Total Operation Time:   22.740 ms
+Unloading 29 unused Assets / (0.7 MB). Loaded Objects now: 8871.
+Memory consumption went from 0.58 GB to 0.58 GB.
+Total: 29.543300 ms (FindLiveObjects: 0.909400 ms CreateObjectMapping: 0.380500 ms MarkObjects: 27.834600 ms  DeleteObjects: 0.080400 ms)
+
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.375000 ms
+Loaded scene 'Assets/Scenes/GameScene.unity'
+	Deserialize:            1.090 ms
+	Integration:            19.470 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       5.090 ms
+	Total Operation Time:   25.653 ms
+Unloading 24 unused Assets / (105.3 KB). Loaded Objects now: 8906.
+Memory consumption went from 0.58 GB to 0.58 GB.
+Total: 29.005400 ms (FindLiveObjects: 0.737200 ms CreateObjectMapping: 0.296400 ms MarkObjects: 27.565100 ms  DeleteObjects: 0.095200 ms)
+
+GPU Resident Drawer disposed.
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.031 ms
+	Integration:            18.822 ms
+	Integration of assets:  0.192 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   20.056 ms
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 8780.
+Memory consumption went from 0.58 GB to 0.58 GB.
+Total: 30.790900 ms (FindLiveObjects: 0.822200 ms CreateObjectMapping: 0.340200 ms MarkObjects: 29.281400 ms  DeleteObjects: 0.022200 ms)
+
+GPU Resident Drawer created.
+Opening scene 'Assets/Scenes/BubbleSort.unity'
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/BubbleSort.unity'
+	Deserialize:            1.824 ms
+	Integration:            19.104 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.031 ms
+	Total Operation Time:   20.960 ms
+Unloading 4 unused Assets / (122.1 KB). Loaded Objects now: 8891.
+Memory consumption went from 0.58 GB to 0.58 GB.
+Total: 28.858500 ms (FindLiveObjects: 0.825500 ms CreateObjectMapping: 0.325500 ms MarkObjects: 27.342000 ms  DeleteObjects: 0.056600 ms)
+
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+GPU Resident Drawer disposed.
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.674 ms
+	Integration:            20.404 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   21.088 ms
+Unloading 2 unused Assets / (420.4 KB). Loaded Objects now: 8804.
+Memory consumption went from 0.57 GB to 0.57 GB.
+Total: 28.646200 ms (FindLiveObjects: 0.746900 ms CreateObjectMapping: 0.266200 ms MarkObjects: 27.225000 ms  DeleteObjects: 0.057900 ms)
+
+GPU Resident Drawer created.
+Opening scene 'Assets/Scenes/BouncingBall.unity'
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/BouncingBall.unity'
+	Deserialize:            0.992 ms
+	Integration:            19.630 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.033 ms
+	Total Operation Time:   20.656 ms
+Unloading 5 unused Assets / (0.8 MB). Loaded Objects now: 8864.
+Memory consumption went from 0.58 GB to 0.58 GB.
+Total: 29.598000 ms (FindLiveObjects: 0.848000 ms CreateObjectMapping: 0.345700 ms MarkObjects: 28.015500 ms  DeleteObjects: 0.064600 ms)
+
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Время ниже порога скорости: 0,02 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+GPU Resident Drawer created.
+Время ниже порога скорости: 0,30 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+Время ниже порога скорости: 0,32 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+Время ниже порога скорости: 0,32 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+Время ниже порога скорости: 0,32 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+Время ниже порога скорости: 0,32 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+Время ниже порога скорости: 0,32 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+Время ниже порога скорости: 0,32 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+Время ниже порога скорости: 0,32 сек.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BouncingBall/<MeasureSlowTime>d__12:MoveNext () (at Assets/KT7/Task3/Ball.cs:74)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/KT7/Task3/Ball.cs Line: 74)
+
+GPU Resident Drawer disposed.
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.451 ms
+	Integration:            22.569 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   23.029 ms
+Unloading 23 unused Assets / (2.3 MB). Loaded Objects now: 8823.
+Memory consumption went from 0.58 GB to 0.58 GB.
+Total: 30.037400 ms (FindLiveObjects: 0.751400 ms CreateObjectMapping: 0.276700 ms MarkObjects: 28.604700 ms  DeleteObjects: 0.098400 ms)
+
+GPU Resident Drawer created.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-7JRT-73S5-6MN9-2GWG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10171626374051-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+GPU Resident Drawer disposed.
+GPU Resident Drawer created.
+Opening scene 'Assets/Scenes/EnemyShop.unity'
+Unloading 10 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/EnemyShop.unity'
+	Deserialize:            21.313 ms
+	Integration:            30.204 ms
+	Integration of assets:  2.590 ms
+	Thread Wait Time:       0.035 ms
+	Total Operation Time:   54.142 ms
+Unloading 6 unused Assets / (0.6 MB). Loaded Objects now: 9181.
+Memory consumption went from 0.59 GB to 0.58 GB.
+Total: 29.442100 ms (FindLiveObjects: 0.902700 ms CreateObjectMapping: 0.365700 ms MarkObjects: 27.813000 ms  DeleteObjects: 0.048300 ms)
+
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+Улучшено юнитов: 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyChanger:UpgradeByName () (at Assets/KT7/Task4/EnemyChanger.cs:77)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/UI/Core/Button.cs:71)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/UI/Core/Button.cs:115)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointerButton (UnityEngine.InputSystem.UI.PointerModel/ButtonState&,UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:727)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointer (UnityEngine.InputSystem.UI.PointerModel&) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:486)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:Process () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:2405)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+(Filename: Assets/KT7/Task4/EnemyChanger.cs Line: 77)
+
+Улучшено юнитов: 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyChanger:UpgradeByName () (at Assets/KT7/Task4/EnemyChanger.cs:77)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/UI/Core/Button.cs:71)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/UI/Core/Button.cs:115)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointerButton (UnityEngine.InputSystem.UI.PointerModel/ButtonState&,UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:727)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointer (UnityEngine.InputSystem.UI.PointerModel&) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:486)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:Process () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:2405)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@0f30cee369f3/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+(Filename: Assets/KT7/Task4/EnemyChanger.cs Line: 77)
+
+GPU Resident Drawer disposed.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            4.218 ms
+	Integration:            24.145 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.006 ms
+	Total Operation Time:   28.372 ms
+Unloading 6 unused Assets / (486.5 KB). Loaded Objects now: 9092.
+Memory consumption went from 0.58 GB to 0.58 GB.
+Total: 28.807200 ms (FindLiveObjects: 0.782800 ms CreateObjectMapping: 0.314000 ms MarkObjects: 27.343300 ms  DeleteObjects: 0.055200 ms)
+
+GPU Resident Drawer created.
+Asset Pipeline Refresh (id=fa307cac794e30541a0fcfb7cd9c7ad5): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Opening scene 'Assets/Scenes/Mechanics.unity'
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Mechanics.unity'
+	Deserialize:            2.610 ms
+	Integration:            19.678 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.034 ms
+	Total Operation Time:   22.323 ms
+Unloading 91 unused Assets / (0.7 MB). Loaded Objects now: 8979.
+Memory consumption went from 0.59 GB to 0.59 GB.
+Total: 29.747000 ms (FindLiveObjects: 0.919900 ms CreateObjectMapping: 0.371800 ms MarkObjects: 27.993000 ms  DeleteObjects: 0.150400 ms)
+
+Asset Pipeline Refresh (id=cb86417cb38339d45828718511730d06): Total: 0.023 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=937d2358ac243b446b0aaa1e489a6c7e): Total: 0.002 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Opening scene 'Assets/Scenes/Mechanics.unity'
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Mechanics.unity'
+	Deserialize:            2.589 ms
+	Integration:            20.237 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.036 ms
+	Total Operation Time:   22.864 ms
+Unloading 1 unused Assets / (59.7 KB). Loaded Objects now: 8982.
+Memory consumption went from 0.59 GB to 0.59 GB.
+Total: 28.881800 ms (FindLiveObjects: 0.736400 ms CreateObjectMapping: 0.239900 ms MarkObjects: 27.560900 ms  DeleteObjects: 0.037300 ms)
+
+Asset Pipeline Refresh (id=3465aa54b81892b4ca3ef2aa578e48c4): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=110baecd537c4a9418e16bc30ec8fe4f): Total: 0.002 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=4b6325769edbde8418cb9e053c0e9baa): Total: 0.002 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+GPU Resident Drawer disposed.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+GPU Resident Drawer created.
+Нужен другой ключ!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DoorInteractable:Interact (PlayerInteraction) (at Assets/KT8/DoorInteractable.cs:72)
+PlayerInteraction:TryInteract () (at Assets/KT8/PlayerInteraction.cs:117)
+PlayerInteraction:Update () (at Assets/KT8/PlayerInteraction.cs:75)
+
+(Filename: Assets/KT8/DoorInteractable.cs Line: 72)
+
+Нужен другой ключ!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DoorInteractable:Interact (PlayerInteraction) (at Assets/KT8/DoorInteractable.cs:72)
+PlayerInteraction:TryInteract () (at Assets/KT8/PlayerInteraction.cs:117)
+PlayerInteraction:Update () (at Assets/KT8/PlayerInteraction.cs:75)
+
+(Filename: Assets/KT8/DoorInteractable.cs Line: 72)
+
+Дверь открывается!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DoorInteractable:Interact (PlayerInteraction) (at Assets/KT8/DoorInteractable.cs:68)
+PlayerInteraction:TryInteract () (at Assets/KT8/PlayerInteraction.cs:117)
+PlayerInteraction:Update () (at Assets/KT8/PlayerInteraction.cs:75)
+
+(Filename: Assets/KT8/DoorInteractable.cs Line: 68)
+
+Нужен другой ключ!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DoorInteractable:Interact (PlayerInteraction) (at Assets/KT8/DoorInteractable.cs:72)
+PlayerInteraction:TryInteract () (at Assets/KT8/PlayerInteraction.cs:117)
+PlayerInteraction:Update () (at Assets/KT8/PlayerInteraction.cs:75)
+
+(Filename: Assets/KT8/DoorInteractable.cs Line: 72)
+
+Нужен другой ключ!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DoorInteractable:Interact (PlayerInteraction) (at Assets/KT8/DoorInteractable.cs:72)
+PlayerInteraction:TryInteract () (at Assets/KT8/PlayerInteraction.cs:117)
+PlayerInteraction:Update () (at Assets/KT8/PlayerInteraction.cs:75)
+
+(Filename: Assets/KT8/DoorInteractable.cs Line: 72)
+
+Дверь открывается!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DoorInteractable:Interact (PlayerInteraction) (at Assets/KT8/DoorInteractable.cs:68)
+PlayerInteraction:TryInteract () (at Assets/KT8/PlayerInteraction.cs:117)
+PlayerInteraction:Update () (at Assets/KT8/PlayerInteraction.cs:75)
+
+(Filename: Assets/KT8/DoorInteractable.cs Line: 68)
+
+Дверь открывается!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DoorInteractable:Interact (PlayerInteraction) (at Assets/KT8/DoorInteractable.cs:68)
+PlayerInteraction:TryInteract () (at Assets/KT8/PlayerInteraction.cs:117)
+PlayerInteraction:Update () (at Assets/KT8/PlayerInteraction.cs:75)
+
+(Filename: Assets/KT8/DoorInteractable.cs Line: 68)
+
+GPU Resident Drawer disposed.
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.751 ms
+	Integration:            21.408 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.007 ms
+	Total Operation Time:   22.167 ms
+Unloading 17 unused Assets / (1.6 MB). Loaded Objects now: 8885.
+Memory consumption went from 0.59 GB to 0.59 GB.
+Total: 29.548500 ms (FindLiveObjects: 0.760700 ms CreateObjectMapping: 0.255200 ms MarkObjects: 28.110500 ms  DeleteObjects: 0.112100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-7JRT-73S5-6MN9-2GWG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 10171626374051-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+GPU Resident Drawer created.
+Asset Pipeline Refresh (id=02ad8a148b421b64fac6df687ebc7659): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 38546; Successful remaps: 18954
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout D:\Unity\Prog\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/Admin/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=b9ee1aec1a76692448d2e3e0a2527472): Total: 0.058 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+GPU Resident Drawer disposed.
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-Admin-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Admin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000004948, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004948, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3924
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795631352563,"processId":10260,"allocatedMemory":17980462,"memoryLabels":[{"Default":214570},{"Permanent":15516},{"NewDelete":77041},{"Thread":4197984},{"Manager":2335261},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":857140},{"Material":68},{"GfxDevice":55968},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":22336},{"Input":45280},{"JobScheduler":256},{"TextLib":13597},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1319264},{"BaseObject":49296},{"Resource":1252},{"Renderer":2384},{"Transform":4685},{"File":54913},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":359393},{"StaticString":3808},{"Utility":2673626},{"Curl":48},{"PoolAlloc":2840},{"AI":80},{"TypeTree":14973},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7296},{"WebRequest":11761},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":540},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":269707},{"EditorUtility":163838},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4665144},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36961},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}

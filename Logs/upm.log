@@ -1,0 +1,34 @@
+[2026-11-25T18:20:14.281Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.2f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 10260 --ipc-path Unity-Upm-10260 -l 2 --log-file D:\\Unity\\Prog/Logs/upm.log
+[2026-11-25T18:20:14.284Z][INFO] Detected environment variables:
+  HTTPS_PROXY=http://127.0.0.1:10809/
+  HTTP_PROXY=http://127.0.0.1:10809/
+  NO_PROXY=localhost,127.*,10.*,172.16.*,172.17.*,172.18.*,172.19.*,172.20.*,172.21.*,172.22.*,172.23.*,172.24.*,172.25.*,172.26.*,172.27.*,172.28.*,172.29.*,172.30.*,172.31.*,192.168.*,127.0.0.1,::1
+[2026-11-25T18:20:14.315Z][INFO] IPC server started (IPC path=Unity-Upm-10260).
+[2026-11-25T18:20:14.315Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-10260.
+[2026-11-25T18:20:16.511Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-25T18:20:16.579Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-25T18:20:16.596Z][INFO] config:project:get-registries --> 200 (17 ms)
+[2026-11-25T18:20:16.704Z][INFO] project:list-packages --> 200 (193 ms)
+[2026-11-25T18:20:16.747Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-25T18:20:16.850Z][INFO] project:list-packages --> 200 (103 ms)
+[2026-11-25T18:20:20.280Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-25T18:20:20.349Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-25T18:20:20.407Z][INFO] project:list-packages --> 200 (127 ms)
+[2026-11-25T18:20:20.471Z][INFO] project:list-packages --> 200 (122 ms)
+[2026-11-25T18:20:20.583Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-25T18:20:20.703Z][INFO] project:list-packages --> 200 (120 ms)
+[2026-11-25T18:20:20.723Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-25T18:20:20.727Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-25T18:20:22.993Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-25T18:20:23.099Z][INFO] project:list-packages --> 200 (106 ms)
+[2026-11-25T18:20:25.893Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-25T18:20:28.315Z][INFO] project:list-packages --> 200 (2422 ms)
